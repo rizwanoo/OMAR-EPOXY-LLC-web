@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 132" fill="none" role="img" aria-label="OMAR EPOXY - Garage Epoxy Floors - Excellence and Quality Workmanship">
+  <defs>
+    <linearGradient id="omarSilverLeft" x1="12" y1="114" x2="112" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7F8D99"/>
+      <stop offset="50%" stop-color="#E9ECEF"/>
+      <stop offset="100%" stop-color="#BFC8D0"/>
+    </linearGradient>
+    <linearGradient id="omarBlueRight" x1="112" y1="8" x2="218" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#24B9D8"/>
+      <stop offset="48%" stop-color="#167BC5"/>
+      <stop offset="100%" stop-color="#123B64"/>
+    </linearGradient>
+  </defs>
+  <!-- Left upward silver/white architectural chevrons matching original Omar Epoxy emblem -->
+  <polygon points="10,104 94,14 106,14 22,104" fill="url(#omarSilverLeft)" stroke="#161B21" stroke-width="1.5"/>
+  <polygon points="32,104 103,28 115,28 44,104" fill="#FFFFFF" stroke="#167BC5" stroke-width="1.75"/>
+  <polygon points="54,104 112,42 124,42 66,104" fill="#FFFFFF" stroke="#167BC5" stroke-width="1.75"/>
+  <polygon points="76,104 121,56 133,56 88,104" fill="#167BC5"/>
+
+  <!-- Right architectural blue roof/beam bars matching original Omar Epoxy emblem -->
+  <polygon points="102,8 115,8 205,104 192,104" fill="url(#omarBlueRight)"/>
+  <polygon points="124,8 137,8 227,104 214,104" fill="url(#omarBlueRight)"/>
+  <polygon points="146,8 159,8 249,104 236,104" fill="#123B64"/>
+
+  <!-- Primary Brand Wordmark -->
+  <text x="192" y="64" font-family="Barlow, Arial, sans-serif" font-weight="900" font-size="38" letter-spacing="1" fill="#161B21">OMAR</text>
+  <text x="192" y="98" font-family="Barlow, Arial, sans-serif" font-weight="900" font-size="35" letter-spacing="1" fill="#167BC5">EPOXY</text>
+
+  <!-- Sub-banner -->
+  <text x="10" y="119" font-family="Barlow, Arial, sans-serif" font-weight="800" font-size="13.5" letter-spacing="1.4" fill="#161B21">GARAGE EPOXY FLOORS</text>
+  <text x="194" y="119" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="8.2" letter-spacing="0.4" fill="#475569">"EXCELLENCE AND QUALITY WORKMANSHIP"</text>
+</svg>
